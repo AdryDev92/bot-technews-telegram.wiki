@@ -1,3 +1,3 @@
 Welcome to the bot-technews-telegram wiki!
 
-This is the [page 2](https://github.com/AdryDev92/bot-technews-telegram/wiki/Testing-Page-2)
+This is a simple bot based 100% in php to receive news and give some orders like commands in Telegram.
